@@ -6,9 +6,6 @@
 
 
 > [!TIP]
-> Check out my posts in December 2026: [A Guide to Multi-Agent SWE Straight Outta SF](https://marina.nullstar.fun/blog/report_multi_agents.html) · [Towards a SotA Data Layer for Agentic Memory](https://marina.nullstar.fun/blog/idea_documents_to_agents.html) · [Herding My Coding Agents on Omarchy](https://marina.nullstar.fun/blog/idea_herding.html) · [Load up your Matrix](https://nullstar.games/news/mymatrix/)
-
-> [!IMPORTANT]
 > 🌞 Load up your [Matrix](https://mymatrix.fun)!
 
 <br>
